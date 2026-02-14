@@ -1,0 +1,22 @@
+[project]
+name = "ambiance-clipper"
+version = "0.1.0"
+description = "Download and clip ambiance audio from YouTube"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "durationpy>=0.10",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.1",
+    "ty>=0.0.17",
+]
+
+[project.scripts]
+ambiance-clipper = "ambiance_clipper:main"
